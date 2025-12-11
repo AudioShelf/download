@@ -12,13 +12,13 @@
 
   <h3 style="margin-top: 20px;">⬇️ Download for Windows (x64)</h3>
 
-  <a href="https://AudioShelf.github.io/setup" style="text-decoration: none;">
+  <a href="https://github.com/M-Rajabi-Dev/AudioShelf/releases/download/v1.1.0/AudioShelf-1.1.0-Win64-Setup.exe" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/DOWNLOAD-SETUP.EXE-2ea44f?style=for-the-badge&logo=windows&logoColor=white&labelColor=1f2328" height="55" alt="Download Setup">
   </a>
 
   <br><br>
 
-  <a href="https://AudioShelf.github.io/portable" style="text-decoration: none;">
+  <a href="https://github.com/M-Rajabi-Dev/AudioShelf/releases/download/v1.1.0/AudioShelf-1.1.0-Win64-Portable.zip" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE.ZIP-0063c6?style=for-the-badge&logo=archive&logoColor=white&labelColor=1f2328" height="55" alt="Download Portable">
   </a>
 
